@@ -1,36 +1,74 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TimeTravel Agency — Webapp Interactive
 
-## Getting Started
+Webapp pour une agence de voyage temporel fictive, créée dans le cadre d'un projet pédagogique M1/M2 Digital & IA.
 
-First, run the development server:
+## Stack Technique
+
+- **Framework** : Next.js 16 (App Router) + TypeScript
+- **Styles** : Tailwind CSS v4
+- **Animations** : Framer Motion
+- **Polices** : Playfair Display (titres) + Lato (corps)
+- **IA Chatbot** : Mistral AI API (`mistral-small-latest`)
+- **Déploiement** : Vercel (recommandé)
+
+## Features
+
+- Landing page immersive avec champ d'étoiles animé
+- Présentation de l'agence avec statistiques
+- Galerie de 3 destinations temporelles avec cards interactives expandables
+- Quiz de personnalisation (4 questions) pour recommander une destination
+- Chatbot IA conversationnel flottant (Mistral AI)
+- Design responsive dark mode avec accents dorés
+- Navigation sticky avec menu mobile
+
+## Destinations
+
+| Destination | Époque | Prix | Durée |
+|---|---|---|---|
+| 🗼 Paris | Belle Époque 1889 | 15 000€ | 7 jours |
+| 🦕 Crétacé | -65 millions d'ans | 25 000€ | 5 jours |
+| 🎨 Florence | Renaissance 1504 | 18 000€ | 6 jours |
+
+## Installation
+
+```bash
+npm install
+```
+
+## Configuration
+
+Copiez `.env.local.example` en `.env.local` et ajoutez votre clé Mistral AI :
+
+```bash
+cp .env.local.example .env.local
+```
+
+Obtenez une clé gratuite sur [console.mistral.ai](https://console.mistral.ai/).
+
+Le chatbot fonctionne aussi sans clé API (réponse de fallback).
+
+## Démarrage
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Ouvrez [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Déploiement Vercel
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npx vercel --prod
+```
 
-## Learn More
+Ajoutez la variable d'environnement `MISTRAL_API_KEY` dans les settings Vercel.
 
-To learn more about Next.js, take a look at the following resources:
+## IA Utilisées
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Code** : Claude Sonnet 4.6 (via Claude Code)
+- **Chatbot** : Mistral Small via API officielle
+- **Animations** : Framer Motion (open source)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Licence
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Projet pédagogique — M1/M2 Digital & IA
